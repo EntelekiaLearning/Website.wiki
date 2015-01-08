@@ -17,9 +17,9 @@
 	 - ? for unit testing `*`
 	 - Semantic UI for design
  - HTML
-	 - JADE for markup
+	 - Jade for markup
  - CSS
-	 - Stylus for markup `*`
+	 - Stylus for markup
 
 **Backend**
 
@@ -34,7 +34,7 @@
 ##Conventions
 
  - camelCase
- - 4 tab spaces for indent
+ - 2 tab spaces for indent
  - document all REST endpoints
  - add comments where needed
  - use good variable and class names
