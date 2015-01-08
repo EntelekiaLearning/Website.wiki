@@ -1,5 +1,3 @@
-
-
 ## Entelekia Roadmap
 
 #### M.V.P. Alpha
@@ -10,7 +8,7 @@
 
 2. Build graph database with first draft of data model and populate with some test data.
 	* Tim: finish drawing of data model
-	* Matthew: research Graph Databases and implement Cayley
+	* Matthew: implement Cayley
 
 3. Create "Explore" page and tree-structured UI for browsing (shows both Opportunities and Resources)
 	* Tim: create drawing of UI
