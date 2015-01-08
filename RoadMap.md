@@ -12,7 +12,7 @@
 	* Tim: finish drawing of data model
 	* Matthew: research Graph Databases and implement Cayley
 
-3. Create "Explore" page and tree-structured UI for browsing
+3. Create "Explore" page and tree-structured UI for browsing (shows both Opportunities and Resources)
 	* Tim: create drawing of UI
 	* Matthew: research best way to implement this (something simple, requiring little processing)
 	* Tim: define a early set of "Topics" data (and their relationships) to let us test the UI 
