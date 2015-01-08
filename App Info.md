@@ -1,4 +1,4 @@
-#Application Information
+#App Info
 *(this wiki entry is just for developers)*
 
 `*` = "hasn't been implemented*
