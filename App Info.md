@@ -38,3 +38,7 @@
  - document all REST endpoints
  - add comments where needed
  - use good variable and class names
+
+##Browser Requirements
+
+- IE9 and better
