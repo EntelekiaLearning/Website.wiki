@@ -8,7 +8,7 @@
 
 2. Build graph database with first draft of data model and populate with some test data.
 	* Tim: finish drawing of data model
-	* Matthew: implement Cayley
+	* Matthew: implement [Neo4j](https://github.com/versae/neo4j-rest-client)
 
 3. Create "Explore" page and tree-structured UI for browsing (shows both Opportunities and Resources)
 	* Tim: create drawing of UI
