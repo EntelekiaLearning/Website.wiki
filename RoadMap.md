@@ -2,20 +2,21 @@
 
 #### M.V.P. Alpha
 1. Create homepage with description of the project and link to the place-holder Explore page. 
-	* Tim: writes copy, draws layout
-	* Matthew: builds page, implements layout
+	* ~~Tim: writes copy, draws layout~~
+	* ~~Matthew: builds page, implements layout~~
 	* Tim: tweaks CSS, finalizes design, puts in content and images
 
-2. Build graph database with first draft of data model and populate with some test data.
-	* Tim: finish drawing of data model
-	* Matthew: implement [Neo4j](https://github.com/versae/neo4j-rest-client)
-
-3. Create "Explore" page and tree-structured UI for browsing (shows both Opportunities and Resources)
-	* Tim: create drawing of UI
-	* Matthew: research best way to implement this (something simple, requiring little processing)
-	* Tim: define a early set of "Topics" data (and their relationships) to let us test the UI 
-	* Matthew: build the tree-structured UI and connect to DB
+2. Create "Explore" page and tree-structured UI for browsing (shows both Opportunities and Resources)
+	* ~~Tim: create drawing of UI~~
+	* ~~Matthew: research best way to implement this (something simple, requiring little processing)~~
+	* Matthew: build the tree-structured UI
 	* Add pathways layer (sidebar?)
+
+3. Build graph database with first draft of data model and populate with some test data.
+	* Tim: finish drawing of data model
+        * Tim: define a early set of "Topics" data (and their relationships) to let us test the UI 
+	* Matthew: implement [Neo4j](https://github.com/versae/neo4j-rest-client)
+        * Matthew: connect Explore UI to db
 
 4. Create page template for opportunities and resources
 	* Tim: Draw wireframe and design layout
