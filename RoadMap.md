@@ -14,9 +14,9 @@
 
 3. Build graph database with first draft of data model and populate with some test data.
 	* Tim: finish drawing of data model
-        * Tim: define a early set of "Topics" data (and their relationships) to let us test the UI 
+	* Tim: define a early set of "Topics" data (and their relationships) to let us test the UI 
 	* Matthew: implement [Neo4j](https://github.com/versae/neo4j-rest-client)
-        * Matthew: connect Explore UI to db
+	* Matthew: connect Explore UI to db
 
 4. Create page template for opportunities and resources
 	* Tim: Draw wireframe and design layout
