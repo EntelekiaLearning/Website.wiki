@@ -9,7 +9,7 @@
 2. Create "Explore" page and tree-structured UI for browsing (shows both Opportunities and Resources)
 	* ~~Tim: create drawing of UI~~
 	* ~~Matthew: research best way to implement this (something simple, requiring little processing)~~
-	* Matthew: build the tree-structured UI
+	* ~~Matthew: build the tree-structured UI~~ (TODO: need to add HTML5 canvas "lines")
 	* Add pathways layer (sidebar?)
 
 3. Build graph database with first draft of data model and populate with some test data.
@@ -20,7 +20,7 @@
 
 4. Create page template for opportunities and resources
 	* Tim: Draw wireframe and design layout
-	* Matthew: Build page template
+	* ~~Matthew: Build page template~~
 
 5. Create page template for Pathways
 	* Tim: Draw wireframe and design layout
