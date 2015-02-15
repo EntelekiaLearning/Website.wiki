@@ -28,7 +28,6 @@
  - Python
 	 - Flask for API development
 	 - unittest for unit testing `*`
-	 - Pyley for Cayley database access `*`
  - Neo4j Graph database `*`
 
 ##Conventions
